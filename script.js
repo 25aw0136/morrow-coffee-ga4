@@ -1,0 +1,4 @@
+document.querySelector('.menu-toggle')?.addEventListener('click',()=>document.querySelector('nav').classList.toggle('open'));
+document.querySelectorAll('.tabs button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');const target=btn.textContent.trim();document.querySelectorAll('.menu-item').forEach(item=>item.style.display=target==='全部'||({咖啡:'coffee',无咖啡因:'decaf',甜点:'cake'}[target]===item.dataset.type)?'grid':'none')}));
+document.querySelector('#reservation-form')?.addEventListener('submit',e=>{e.preventDefault();document.querySelector('#modal').classList.add('show')});
+document.querySelector('.close')?.addEventListener('click',()=>document.querySelector('#modal').classList.remove('show'));
